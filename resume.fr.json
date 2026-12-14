@@ -3,14 +3,13 @@
   "basics": {
     "name": "Xavier Saliniere",
     "label": "Développeur front-end senior",
-    "image": "https://raw.githubusercontent.com/nipsysdev/resume/refs/heads/main/photo.png",
+    "image": "photo.png",
     "email": "bonjour@xav.dev",
     "phone": "+33 7 59 96 51 03",
     "url": "https://xav.dev",
-    "summary": "Je construis les interfaces dont les équipes d'entreprise ont besoin au quotidien, et je les rends fiables : tests automatisés, intégration continue, composants réutilisables. Chez Bell Canada, ce sont une console de gestion des pare-feu dont j'ai écrit 65 %, et l'agent IA conversationnel d'Insights, livré en trois semaines. Chez Renault Digital, ce sont les standards et l'architecture de l'équipe front-end d'une application automobile. Développeur front-end senior (TypeScript, Vue, Angular, React), je cherche un CDI à partir du 20 janvier 2027, en remote, hybride ou sur site, à Bordeaux ou dans la plupart des villes de France.",
+    "summary": "Fort de mes 10 ans d'expérience en développement Web, je suis spécialisé dans la conception d'applications d'entreprise complexes. Je maîtrise les frameworks de développement front-end les plus utilisés : Angular, Vue.js ainsi que React. La fiabilité des applications sur lesquelles je travaille, ainsi que l'implémentation de tests automatisés et d'intégration continue, est une priorité à mes yeux. Je suis également passionné par le développement d'agents IA, qui permet aux utilisateurs de travailler avec un agent en supplément d'une interface web. Je reviens en France après avoir vécu 4 ans au Canada et travaillé au sein d'équipes exclusivement anglophones. Je suis disponible pour un CDI à partir du 5 janvier 2027.",
     "location": {
-      "address": "Bordeaux, France (installation en janvier 2027)",
-      "countryCode": "FR"
+      "address": "Bordeaux, France"
     },
     "nationality": "Citoyen français",
     "profiles": [
@@ -27,17 +26,6 @@
     ]
   },
   "work": [
-    {
-      "name": "Talan",
-      "position": "Développeur Full-Stack Senior",
-      "startDate": "2022-01",
-      "endDate": "2026-06",
-      "summary": "Consultant en développement front-end ; mission principale chez Bell Canada.",
-      "highlights": [
-        "Depuis juin 2026 : pause et préparation d'une installation en France (janvier 2027)."
-      ],
-      "url": "https://talan.com"
-    },
     {
       "name": "Bell Canada (via Talan)",
       "position": "Développeur Full-Stack Senior",
@@ -107,20 +95,38 @@
         "Next.js",
         "Pinia",
         "Redux",
+        "shadcn/ui",
         "Tailwind CSS",
-        "Vite",
+        "Vite"
+      ]
+    },
+    {
+      "name": "Architecture et pratiques",
+      "keywords": [
+        "Design systems",
+        "Micro-frontends",
+        "Intégration d'API REST",
+        "Performance web"
+      ]
+    },
+    {
+      "name": "Tests",
+      "keywords": [
         "Vitest",
         "Jest",
-        "Cypress",
         "Playwright",
-        "tests unitaires et end-to-end",
-        "API REST",
-        "GitLab CI/CD",
-        "GitHub Actions",
-        "Docker",
-        "Node.js",
-        "agents IA (Google ADK, Gemini)",
-        "Git"
+        "Cypress",
+        "Vue Test Utils",
+        "tests unitaires et end-to-end"
+      ]
+    },
+    {
+      "name": "IA",
+      "keywords": [
+        "Agents IA",
+        "Google ADK",
+        "Gemini",
+        "Prompt engineering"
       ]
     }
   ],
@@ -138,6 +144,7 @@
     "canonical": "https://github.com/nipsysdev/resume",
     "version": "v1.9.0",
     "lastModified": "2026-12-14",
-    "theme": "jsonresume-theme-stackoverflow"
+    "theme": "jsonresume-theme-stackoverflow",
+    "language": "fr"
   }
 }

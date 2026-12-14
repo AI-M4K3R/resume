@@ -3,14 +3,13 @@
   "basics": {
     "name": "Xavier Saliniere",
     "label": "Senior Front-End Developer",
-    "image": "https://raw.githubusercontent.com/nipsysdev/resume/refs/heads/main/photo.png",
+    "image": "photo.png",
     "email": "bonjour@xav.dev",
     "phone": "+33 7 59 96 51 03",
     "url": "https://xav.dev",
-    "summary": "I build the interfaces enterprise teams need every day, and I make them reliable: automated tests, continuous integration, reusable components. At Bell Canada, that meant a firewall-management console 65% of which I wrote, and Insights' conversational AI agent, delivered in three weeks. At Renault Digital, it meant the standards and architecture of the front-end team behind an automotive application. Senior front-end developer (TypeScript, Vue, Angular, React), I am looking for a permanent role from 20 January 2027, remote, hybrid or on-site, in Bordeaux or most French cities.",
+    "summary": "I build the applications enterprise teams use every day, and I make them reliable: automated tests, continuous integration, reusable components. At Bell Canada, that meant a firewall-management console 65% of which I wrote, and Insights' conversational AI agent, delivered in three weeks. At Renault Digital, it meant the standards and architecture of the front-end team behind an automotive application. Senior front-end developer (TypeScript, Vue, Angular, React), I am looking for a permanent role from 5 January 2027, remote, hybrid or on-site, in Bordeaux or most French cities.",
     "location": {
-      "address": "Bordeaux, France (relocating in January 2027)",
-      "countryCode": "FR"
+      "address": "Bordeaux, France"
     },
     "nationality": "French Citizen",
     "profiles": [
@@ -27,17 +26,6 @@
     ]
   },
   "work": [
-    {
-      "name": "Talan",
-      "position": "Senior Full-Stack Developer",
-      "startDate": "2022-01",
-      "endDate": "2026-06",
-      "summary": "Front-end development consultancy; main assignment at Bell Canada.",
-      "highlights": [
-        "Since June 2026: break and preparation for relocation to France (January 2027)."
-      ],
-      "url": "https://talan.com"
-    },
     {
       "name": "Bell Canada (via Talan)",
       "position": "Senior Full-Stack Developer",
@@ -107,20 +95,38 @@
         "Next.js",
         "Pinia",
         "Redux",
+        "shadcn/ui",
         "Tailwind CSS",
-        "Vite",
+        "Vite"
+      ]
+    },
+    {
+      "name": "Architecture and practices",
+      "keywords": [
+        "Design systems",
+        "Micro-frontends",
+        "REST API integration",
+        "Web performance"
+      ]
+    },
+    {
+      "name": "Testing",
+      "keywords": [
         "Vitest",
         "Jest",
-        "Cypress",
         "Playwright",
-        "Unit and end-to-end testing",
-        "REST APIs",
-        "GitLab CI/CD",
-        "GitHub Actions",
-        "Docker",
-        "Node.js",
-        "AI agents (Google ADK, Gemini)",
-        "Git"
+        "Cypress",
+        "Vue Test Utils",
+        "Unit and end-to-end testing"
+      ]
+    },
+    {
+      "name": "AI",
+      "keywords": [
+        "AI agents",
+        "Google ADK",
+        "Gemini",
+        "Prompt engineering"
       ]
     }
   ],
