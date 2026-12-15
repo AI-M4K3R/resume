@@ -93,20 +93,34 @@
         "TypeScript",
         "JavaScript",
         "Next.js",
+        "Node.js",
         "Pinia",
         "Redux",
-        "shadcn/ui",
-        "Tailwind CSS",
         "Vite"
       ]
     },
     {
-      "name": "Architecture and practices",
+      "name": "UI and architecture",
       "keywords": [
         "Design systems",
+        "Storybook",
+        "Tailwind CSS",
+        "shadcn/ui",
         "Micro-frontends",
         "REST API integration",
-        "Web performance"
+        "Internationalisation (i18n)",
+        "Data visualisation (Chart.js)"
+      ]
+    },
+    {
+      "name": "Quality and practices",
+      "keywords": [
+        "Web performance",
+        "Accessibility (RGAA, WCAG)",
+        "Code review",
+        "Technical documentation",
+        "Agile (Scrum, Kanban)",
+        "Mentoring"
       ]
     },
     {
@@ -118,6 +132,16 @@
         "Cypress",
         "Vue Test Utils",
         "Unit and end-to-end testing"
+      ]
+    },
+    {
+      "name": "CI/CD and deployment",
+      "keywords": [
+        "GitLab CI/CD",
+        "GitHub Actions",
+        "Docker",
+        "Git hooks (Lefthook, Husky)",
+        "Application monitoring (New Relic, Sentry, Elastic APM)"
       ]
     },
     {

@@ -7,7 +7,7 @@
     "email": "bonjour@xav.dev",
     "phone": "+33 7 59 96 51 03",
     "url": "https://xav.dev",
-    "summary": "Fort de mes 10 ans d'expérience en développement Web, je suis spécialisé dans la conception d'applications d'entreprise complexes. Je maîtrise les frameworks de développement front-end les plus utilisés : Angular, Vue.js ainsi que React. La fiabilité des applications sur lesquelles je travaille, ainsi que l'implémentation de tests automatisés et d'intégration continue, est une priorité à mes yeux. Je suis également passionné par le développement d'agents IA, qui permet aux utilisateurs de travailler avec un agent en supplément d'une interface web. Je reviens en France après avoir vécu 4 ans au Canada et travaillé au sein d'équipes exclusivement anglophones. Je suis disponible pour un CDI à partir du 5 janvier 2027.",
+    "summary": "Fort de mes 10 ans d'expérience en développement Web, je suis spécialisé dans la conception d'applications d'entreprise complexes. Je maîtrise les frameworks de développement front-end les plus utilisés : Angular, Vue.js ainsi que React. La fiabilité des applications sur lesquelles je travaille, ainsi que l'implémentation de tests automatisés et d'intégration continue, est une priorité à mes yeux. Je suis également passionné par le développement d'agents IA, qui permet aux utilisateurs de travailler via agent en supplément d'une interface web. Je reviens en France après avoir vécu 4 ans au Canada et travaillé au sein d'équipes exclusivement anglophones. Je suis disponible pour un CDI à partir du 5 janvier 2027.",
     "location": {
       "address": "Bordeaux, France"
     },
@@ -93,20 +93,34 @@
         "TypeScript",
         "JavaScript",
         "Next.js",
+        "Node.js",
         "Pinia",
         "Redux",
-        "shadcn/ui",
-        "Tailwind CSS",
         "Vite"
       ]
     },
     {
-      "name": "Architecture et pratiques",
+      "name": "UI et architecture",
       "keywords": [
         "Design systems",
+        "Storybook",
+        "Tailwind CSS",
+        "shadcn/ui",
         "Micro-frontends",
         "Intégration d'API REST",
-        "Performance web"
+        "Internationalisation (i18n)",
+        "Visualisation de données (Chart.js)"
+      ]
+    },
+    {
+      "name": "Qualité et pratiques",
+      "keywords": [
+        "Performance web",
+        "Accessibilité (RGAA, WCAG)",
+        "Revue de code",
+        "Documentation technique",
+        "Agile (Scrum, Kanban)",
+        "Mentorat"
       ]
     },
     {
@@ -118,6 +132,16 @@
         "Cypress",
         "Vue Test Utils",
         "tests unitaires et end-to-end"
+      ]
+    },
+    {
+      "name": "CI/CD et déploiement",
+      "keywords": [
+        "GitLab CI/CD",
+        "GitHub Actions",
+        "Docker",
+        "Git hooks (Lefthook, Husky)",
+        "Supervision applicative (New Relic, Sentry, Elastic APM)"
       ]
     },
     {
