@@ -2,15 +2,14 @@
   "$schema": "https://raw.githubusercontent.com/jsonresume/resume-schema/v1.2.1/schema.json",
   "basics": {
     "name": "Xavier Saliniere",
-    "label": "Founder of 3ème Atelier · Software Engineer",
-    "image": "https://raw.githubusercontent.com/nipsysdev/resume/refs/heads/main/photo.png",
+    "label": "Senior Front-End Developer — Applied AI (Agents, RAG)",
+    "image": "photo.png",
     "email": "bonjour@xav.dev",
     "phone": "+33 7 59 96 51 03",
     "url": "https://xav.dev",
-    "summary": "Software engineer with over ten years of experience in enterprise applications, security, operations and data analytics. Founder of 3ème Atelier, a software development company, since September 2026 — building MesAgents.net, AI agents in the service of professionals. Previously senior full-stack developer at Talan, Renault Digital and Yanport.",
+    "summary": "Drawing on 10 years of experience in web development, I design complex enterprise applications and the AI agents that fit into them. I designed and delivered the conversational agent of Bell Canada's customer-service analytics platform, then built on my own a second agent, with fully local inference, that relies on a knowledge base built from e-mails, with full-text and vector search capabilities. Senior front-end developer (Angular, Vue.js, React, TypeScript), I bring the same care to automated testing and continuous integration. I am returning to France after 4 years in Canada, working in exclusively English-speaking teams. I am available for a permanent position from 5 January 2027.",
     "location": {
-      "address": "Martinique, France",
-      "countryCode": "FR"
+      "address": "Bordeaux, France"
     },
     "nationality": "French Citizen",
     "profiles": [
@@ -28,34 +27,17 @@
   },
   "work": [
     {
-      "name": "3ème Atelier",
-      "position": "Founder",
-      "startDate": "2026-09",
-      "summary": "Software development company (auto-entrepreneur). Building MesAgents.net, AI agents in the service of professionals.",
-      "url": "https://3eme.dev"
-    },
-    {
-      "name": "Talan",
-      "position": "Senior Full-Stack Developer",
-      "startDate": "2022-01",
-      "endDate": "2026-09",
-      "summary": "Senior Consultant specializing in complex enterprise architecture, including R&D work on decentralized infrastructure and AI agent orchestration.",
-      "url": "https://talan.com"
-    },
-    {
       "name": "Bell Canada (via Talan)",
       "position": "Senior Full-Stack Developer",
       "startDate": "2022-01",
       "endDate": "2026-06",
-      "summary": "At Bell Canada's Operations Center, I led full-stack development for enterprise security and analytics platforms, building mission-critical tools for data visualization and real-time monitoring.",
+      "summary": "Front-end development for Bell Canada's security and customer-service analytics platforms, as a senior consultant on assignment (via Talan).",
       "highlights": [
-        "Development of the Insights platform (Vue3/Spring Boot) — AI-powered customer service analytics platform used by over 1,100 users. Built a conversational agent from scratch, enabling natural language querying of the customer service interaction database as well as chart generation.",
-        "Created the new Frontend application for the WAF management platform — Migration of the React frontend to Vue3. Features including firewall policy configuration, virtual servers, and real-time telemetry integration with F5 and backend Go/Spring Boot services.",
-        "Took over development of the vulnerability management platform — Platform for tracking and remediating security vulnerabilities across Bell's entire infrastructure (Vue2/Django).",
-        "Development of the EDR platform — Event detection and response platform for real-time coordination of security incidents with SentinelOne integration (Vue2/Spring Boot).",
-        "Development of the new Phisherman Frontend — Phishing detection and analysis platform, integrating URLScan.io, Symantec, and Wildfire (Vue3/Django, Elasticsearch).",
-        "Took over development of SLURP — Asset management system with barcode tracking and application health monitoring (Vue2/Django).",
-        "Created the UCDB (Unified Configuration Database) platform with API documentation and field management (Vue3/Spring Boot)."
+        "Delivered Insights' conversational AI agent in 3 weeks (Python, Google's Agent Development Kit, Gemini): it answers business users' plain-language questions about customer calls and conversations, searches with 15+ filters, opens transcripts, and generates and displays charts.",
+        "Built the new web firewall management console (WAF, Vue 3, TypeScript): designed its architecture and its 5-step update wizard with validation and cancellation on failure, to update security policies on a selection of devices.",
+        "Took over development of the vulnerability management platform (Vue 2, TypeScript): designed the exception request submission and approval system, implemented new features and maintained the existing application for more than 3 years.",
+        "Took over development of the Insights front-end, used by more than 1,100 people to analyse customer-service interactions (Vue 3, TypeScript): designed the year-over-year comparison screen for recurring themes and keywords, and reworked the granular permissions system (based on Active Directory roles).",
+        "Developed front-ends for three other platforms, including a phishing-analysis console (22 features in nine months: analysis of reported e-mails, real-time dashboard, allowed senders) and an IT asset-management platform (advanced filter system)."
       ],
       "url": "https://www.bell.ca"
     },
@@ -64,11 +46,10 @@
       "position": "Lead Front-End Developer",
       "startDate": "2019-09",
       "endDate": "2022-01",
-      "summary": "Led the Frontend architecture of PRISM — a modular web application for automotive component definition and validation, used by multiple stakeholder roles throughout the vehicle development lifecycle.",
+      "summary": "Front-end lead for a car-part design and validation application where designers, engineers, procurement and compliance work from the same data.",
       "highlights": [
-        "Architected the PRISM modular frontend in Angular 8+, implementing a complex Redux-driven state management system to enable parallel validation of automotive parts across a single source of truth.",
-        "Established coding standards, architectural decisions, and development practices for the frontend team; integrated with Java/Spring Boot backend services and collaborated on API contract design.",
-        "Reduced automotive component validation cycle time by resolving design conflicts earlier in the phase, preventing costly later-stage manufacturing changes."
+        "Took over development of PRISM, a car-part design and validation application started in-house (Angular 8+ front-end, TypeScript, Redux): led its evolution into a mature production application used by every trade involved in car manufacturing, at the head of the front-end development team.",
+        "Front-end team's coding standards and architecture decisions; API contracts co-designed with the back-end teams; Jest and Cypress tests, GitLab CI/CD pipeline."
       ]
     },
     {
@@ -78,8 +59,9 @@
       "endDate": "2019-09",
       "summary": "Full-Stack development of property aggregation and estimation platforms for real estate professionals in France.",
       "highlights": [
-        "Modernized the real estate analytics portal by migrating the frontend from AngularJS to Angular 5, improving development productivity through TypeScript, reusable components, and a more maintainable architecture.",
-        "Engineered key components of a national-scale data pipeline to aggregate property listings across France, implementing resilient scrapers with proxy rotation and regex-based extraction to deduplicate and structure data from millions of records."
+        "Property-data platform for real-estate professionals (agencies and independent agents), aggregating more than 70 million listings: Angular front-end (advanced search, filtering, report generation).",
+        "AngularJS to Angular 5 migration: progressive web app (PWA) — offline loading and performance — and responsive design.",
+        "Back-end at the time: listing-collection pipeline, search indexing (Java, Spring, Elasticsearch)."
       ],
       "url": "https://www.yanport.com"
     }
@@ -102,7 +84,23 @@
   ],
   "skills": [
     {
-      "name": "Frontend Development",
+      "name": "Artificial Intelligence",
+      "keywords": [
+        "AI agents",
+        "Tool calling",
+        "Google ADK",
+        "Gemini",
+        "Prompt engineering",
+        "MCP",
+        "Python",
+        "RAG",
+        "Embeddings",
+        "LLM evaluation",
+        "Local LLMs (MLX)"
+      ]
+    },
+    {
+      "name": "Front-End Development",
       "keywords": [
         "Vue.js",
         "React",
@@ -110,66 +108,71 @@
         "TypeScript",
         "JavaScript",
         "Next.js",
+        "Node.js",
         "Pinia",
         "Redux",
-        "TailwindCSS",
-        "Vite"
+        "Vite",
+        "shadcn/ui"
       ]
     },
     {
-      "name": "Databases",
+      "name": "UI and architecture",
       "keywords": [
-        "PostgreSQL",
-        "MongoDB",
-        "Elasticsearch",
-        "Redis",
-        "RabbitMQ"
+        "Design systems",
+        "Storybook",
+        "Tailwind CSS",
+        "Micro-frontends",
+        "REST API integration",
+        "i18n",
+        "Chart.js",
+        "Tauri, Rust"
       ]
     },
     {
-      "name": "Backend Development",
+      "name": "Quality and practices",
       "keywords": [
-        "Java",
-        "Spring Boot",
-        "Node.js",
-        "Python Django",
-        "Deno",
-        "Rust",
-        "Microservices",
-        "REST APIs"
+        "Web performance",
+        "Code review",
+        "Accessibility (RGAA, WCAG)",
+        "Technical documentation",
+        "Agile (Scrum, Kanban)",
+        "Mentoring"
       ]
     },
     {
-      "name": "DevOps & Infrastructure",
-      "keywords": [
-        "Docker",
-        "GitHub/GitLab CI/CD",
-        "Keycloak",
-        "Linux",
-        "IPFS",
-        "Logos stack",
-        "Self-hosting"
-      ]
-    },
-    {
-      "name": "QA & Testing",
+      "name": "Testing",
       "keywords": [
         "Vitest",
         "Jest",
-        "Cypress",
         "Playwright",
-        "Unit Testing",
-        "End-to-End Testing"
+        "Cypress",
+        "Vue Test Utils",
+        "Unit and end-to-end testing"
       ]
     },
     {
-      "name": "AI & LLM Development",
+      "name": "CI/CD and deployment",
       "keywords": [
-        "Self-hosted AI agent configuration (OpenClaw, Hermes)",
-        "LLM Prompt Engineering",
-        "AI agent skill development",
-        "Multi-agent orchestration",
-        "Google ADK"
+        "GitLab CI/CD",
+        "GitHub Actions",
+        "Docker",
+        "Git hooks (Lefthook, Husky)",
+        "Application monitoring (New Relic, Sentry, Elastic APM)"
+      ]
+    }
+  ],
+  "projects": [
+    {
+      "name": "AnyMatter",
+      "startDate": "2026-08",
+      "endDate": "2026-10",
+      "url": "https://github.com/nipsysdev/AnyMatter",
+      "description": "Personal experiment: design of a conversational agent for macOS that answers the user's plain-language questions through a knowledge base built from a mailbox. All inference local (no cloud) with Apple MLX.",
+      "highlights": [
+        "From the mailbox to the local database: continuous read-only tracking of Apple Mail, incremental copy in batches, MIME parsing, plain-text bodies with quoted replies and signatures stripped.",
+        "From the database to the knowledge base: typed facts extracted by a local model from verbatim quotes (the code types the value — no invented fact); entities (people, places, etc.) and matters (subjects) rebuilt automatically from the messages and the extracted facts; full-text index of the messages (FTS5) and embeddings of segments (sqlite-vec).",
+        "From the question to the answer: router with native function calling to 5 tools, execution in SQL, full-text and vector search fused with a similarity gate, typed answer built by the code and rendered by the React front-end; evaluation on synthetic e-mail corpora and more than 1,300 automated tests.",
+        "Status: the full chain works locally, from the mailbox to the answer. Still missing: attachment processing, connections to sources other than Apple Mail, cross-platform support, conversation follow-ups, better calibration and tests with other mail corpora."
       ]
     }
   ],
@@ -180,13 +183,13 @@
     },
     {
       "language": "English",
-      "fluency": "Bilingual"
+      "fluency": "Bilingual (IELTS, July 2021)"
     }
   ],
   "meta": {
     "canonical": "https://github.com/nipsysdev/resume",
-    "version": "v1.8.0",
-    "lastModified": "2026-11-18",
+    "version": "v1.9.0",
+    "lastModified": "2026-12-14",
     "theme": "jsonresume-theme-stackoverflow"
   }
 }
