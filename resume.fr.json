@@ -33,9 +33,9 @@
       "endDate": "2026-06",
       "summary": "Développement front-end pour les plateformes de sécurité et d'analyse du service client de Bell Canada, en tant que consultant senior en mission (via Talan).",
       "highlights": [
-        "Développement et livraison en 3 semaines de l'agent IA conversationnel d'Insights (Python, ADK, Gemini) : il répond en langage naturel aux questions des métiers sur les appels et les conversations clients, recherche avec 15+ filtres, accède aux transcriptions, génère et affiche des rendus graphiques.",
+        "Développement et livraison en 3 semaines de l'agent IA conversationnel d'Insights (Python, Google ADK, Gemini) : il répond en langage naturel aux questions des métiers sur les appels et les conversations clients, recherche avec 15+ filtres, accède aux transcriptions, génère et affiche des rendus graphiques.",
         "Développement de la nouvelle interface de gestion de pare-feu web (WAF, Vue 3, TypeScript) : design de l'architecture et conception de l'assistant de mise à jour comprenant 5 étapes avec validation et annulation en cas d'échec, permettant la mise à jour des politiques de sécurité sur une sélection de dispositifs.",
-        "Reprise du développement de la plateforme de gestion des vulnérabilités (Vue 2, TypeScript) : conception du système de soumission et d'approbation des demandes d'exceptions, implémentation de nouvelles fonctionnalités et maintenance de l'existant pendant plus de 3 ans.",
+        "Reprise du développement de la plateforme de gestion des vulnérabilités (Vue 2, TypeScript) : conception du système de soumission et d'approbation des demandes d'exception, implémentation de nouvelles fonctionnalités et maintenance de l'existant pendant plus de 3 ans.",
         "Reprise du développement de l'interface d'Insights, utilisée par plus de 1 100 personnes pour analyser les interactions du service client (Vue 3, TypeScript) : conception de l'écran de comparaison annuelle des thèmes et mots-clés récurrents, remaniement du système de permissions granulaires (basé sur les rôles Active Directory).",
         "Interfaces de trois autres plateformes, dont une console d'analyse de phishing (22 fonctionnalités en neuf mois : analyse des e-mails signalés, tableau de bord en temps réel, expéditeurs autorisés) et une plateforme de gestion de parc (système de filtres avancés)."
       ],
@@ -48,9 +48,8 @@
       "endDate": "2022-01",
       "summary": "Responsable front-end d'une application de définition et de validation de pièces automobiles, où designers, ingénieurs, achats et conformité travaillent à partir des mêmes données.",
       "highlights": [
-        "Application de définition et de validation de pièces automobiles (PRISM) : front-end Angular 8+, TypeScript, Redux.",
-        "Standards de code, décisions d'architecture et pratiques de l'équipe front-end ; contrats d'API co-conçus avec les équipes back-end.",
-        "Tests Jest et Cypress, chaîne GitLab CI/CD."
+        "Reprise du développement de PRISM, application de définition et de validation de pièces automobiles amorcée en interne (front-end Angular 8+, TypeScript, Redux) : poursuite de son évolution jusqu'à une application de production mature, utilisée par tous les métiers impliqués dans la fabrication des véhicules, à la tête de l'équipe développement front-end.",
+        "Standards de code et décisions d'architecture de l'équipe front-end ; contrats d'API co-conçus avec les équipes back-end ; tests Jest et Cypress, pipeline GitLab CI/CD."
       ]
     },
     {
@@ -60,8 +59,8 @@
       "endDate": "2019-09",
       "summary": "Développement Full-Stack de plateformes d'agrégation et d'estimation immobilières destinées aux professionnels de l'immobilier en France.",
       "highlights": [
-        "Plateforme de données immobilières pour les professionnels : front-end Angular (recherche avancée, filtrage, rapports).",
-        "Migration AngularJS vers Angular 5 : PWA, responsive.",
+        "Plateforme de données immobilières pour les professionnels (agences et indépendants), agrégeant plus de 70 millions d'annonces : front-end Angular (recherche avancée, filtrage, rapports).",
+        "Migration AngularJS vers Angular 5 : application web progressive (PWA) — chargement hors ligne de l'application et performances — et design responsive.",
         "Back-end de l'époque : pipeline de collecte d'annonces, indexation de recherche (Java, Spring, Elasticsearch)."
       ],
       "url": "https://www.yanport.com"

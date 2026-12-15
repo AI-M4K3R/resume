@@ -48,9 +48,8 @@
       "endDate": "2022-01",
       "summary": "Front-end lead for a car-part design and validation application where designers, engineers, procurement and compliance work from the same data.",
       "highlights": [
-        "Car-part design and validation application (PRISM): Angular 8+ front-end, TypeScript, Redux.",
-        "Coding standards, architecture decisions and development practices of the front-end team; API contracts co-designed with the back-end teams.",
-        "Jest and Cypress tests, GitLab CI/CD pipeline."
+        "Took over development of PRISM, a car-part design and validation application started in-house (Angular 8+ front-end, TypeScript, Redux): led its evolution into a mature production application used by every trade involved in car manufacturing, at the head of the front-end development team.",
+        "Front-end team's coding standards and architecture decisions; API contracts co-designed with the back-end teams; Jest and Cypress tests, GitLab CI/CD pipeline."
       ]
     },
     {
@@ -60,8 +59,8 @@
       "endDate": "2019-09",
       "summary": "Full-Stack development of property aggregation and estimation platforms for real estate professionals in France.",
       "highlights": [
-        "Property-data platform for real-estate professionals: Angular front-end (advanced search, filtering, report generation).",
-        "AngularJS to Angular 5 migration: PWA, responsive design.",
+        "Property-data platform for real-estate professionals (agencies and independent agents), aggregating more than 70 million listings: Angular front-end (advanced search, filtering, report generation).",
+        "AngularJS to Angular 5 migration: progressive web app (PWA) — offline loading and performance — and responsive design.",
         "Back-end at the time: listing-collection pipeline, search indexing (Java, Spring, Elasticsearch)."
       ],
       "url": "https://www.yanport.com"
