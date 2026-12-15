@@ -7,7 +7,7 @@
     "email": "bonjour@xav.dev",
     "phone": "+33 7 59 96 51 03",
     "url": "https://xav.dev",
-    "summary": "I build the applications enterprise teams use every day, and I make them reliable: automated tests, continuous integration, reusable components. At Bell Canada, that meant a firewall-management console 65% of which I wrote, and Insights' conversational AI agent, delivered in three weeks. At Renault Digital, it meant the standards and architecture of the front-end team behind an automotive application. Senior front-end developer (TypeScript, Vue, Angular, React), I am looking for a permanent role from 5 January 2027, remote, hybrid or on-site, in Bordeaux or most French cities.",
+    "summary": "I have 10 years of experience in web development, focused on designing complex enterprise applications. I am proficient in Angular, Vue.js and React, the most widely used front-end frameworks. Reliable applications matter to me: automated testing and continuous integration come with the job. I also enjoy building AI agents, which give users an agent to work with alongside the web interface. After 4 years in Canada and exclusively English-speaking teams, I am returning to France. I am available for a permanent position from 5 January 2027.",
     "location": {
       "address": "Bordeaux, France"
     },
@@ -31,7 +31,7 @@
       "position": "Senior Full-Stack Developer",
       "startDate": "2022-01",
       "endDate": "2026-06",
-      "summary": "Front-end development for Bell Canada's enterprise security and customer-service analytics platforms, as a senior consultant on assignment (via Talan).",
+      "summary": "Front-end development for Bell Canada's security and customer-service analytics platforms, as a senior consultant on assignment (via Talan).",
       "highlights": [
         "Delivered Insights' conversational AI agent in 3 weeks (Python, Google's Agent Development Kit, Gemini): it answers business users' plain-language questions about customer calls and conversations, searches with 15+ filters, opens transcripts, and generates and displays charts.",
         "Built the new web firewall management console (WAF, Vue 3, TypeScript): designed its architecture and its 5-step update wizard with validation and cancellation on failure, to update security policies on a selection of devices.",
