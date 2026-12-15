@@ -84,6 +84,23 @@
   ],
   "skills": [
     {
+      "name": "IA",
+      "keywords": [
+        "Agents IA",
+        "Appel d'outils",
+        "Google ADK",
+        "Gemini",
+        "Prompt engineering",
+        "Serveur MCP",
+        "Python",
+        "RAG",
+        "Embeddings",
+        "Évaluation de LLM",
+        "Tests de non-régression",
+        "LLM locaux (MLX)"
+      ]
+    },
+    {
       "name": "Développement Front-End",
       "keywords": [
         "Vue.js",
@@ -108,7 +125,8 @@
         "Micro-frontends",
         "Intégration d'API REST",
         "Internationalisation (i18n)",
-        "Visualisation de données (Chart.js)"
+        "Visualisation de données (Chart.js)",
+        "Applications desktop (Tauri, Rust)"
       ]
     },
     {
@@ -142,14 +160,18 @@
         "Git hooks (Lefthook, Husky)",
         "Supervision applicative (New Relic, Sentry, Elastic APM)"
       ]
-    },
+    }
+  ],
+  "projects": [
     {
-      "name": "IA",
-      "keywords": [
-        "Agents IA",
-        "Google ADK",
-        "Gemini",
-        "Prompt engineering"
+      "name": "AnyMatter",
+      "startDate": "2026-08",
+      "endDate": "2026-10",
+      "description": "Projet personnel : assistant de messagerie à connaissance locale pour macOS, qui répond en langage naturel aux questions sur la boîte mail de l'utilisateur, avec une inférence entièrement locale (sans cloud).",
+      "highlights": [
+        "Agent à 5 outils en appel de fonctions natif ; recherche hybride associant recherche plein texte (SQLite FTS5) et recherche vectorielle (sqlite-vec), fusionnée par rangs, avec un seuil de similarité qui refuse les réponses sans appui.",
+        "Faits typés extraits à l'ingestion à partir de citations verbatim (aucun fait inventé) ; évaluation sur des corpus d'e-mails synthétiques notés contre une clé de réponses, avec métriques de non-régression.",
+        "Rust, Tauri, React, TypeScript, SQLite ; modèle local servi avec MLX ; serveur MCP ; plus de 1 700 tests automatisés ; intégration continue."
       ]
     }
   ],

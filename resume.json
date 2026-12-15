@@ -84,6 +84,23 @@
   ],
   "skills": [
     {
+      "name": "AI",
+      "keywords": [
+        "AI agents",
+        "Tool calling",
+        "Google ADK",
+        "Gemini",
+        "Prompt engineering",
+        "MCP server",
+        "Python",
+        "RAG",
+        "Embeddings",
+        "LLM evaluation",
+        "Non-regression testing",
+        "Local LLMs (MLX)"
+      ]
+    },
+    {
       "name": "Front-End Development",
       "keywords": [
         "Vue.js",
@@ -108,7 +125,8 @@
         "Micro-frontends",
         "REST API integration",
         "Internationalisation (i18n)",
-        "Data visualisation (Chart.js)"
+        "Data visualisation (Chart.js)",
+        "Desktop apps (Tauri, Rust)"
       ]
     },
     {
@@ -142,14 +160,18 @@
         "Git hooks (Lefthook, Husky)",
         "Application monitoring (New Relic, Sentry, Elastic APM)"
       ]
-    },
+    }
+  ],
+  "projects": [
     {
-      "name": "AI",
-      "keywords": [
-        "AI agents",
-        "Google ADK",
-        "Gemini",
-        "Prompt engineering"
+      "name": "AnyMatter",
+      "startDate": "2026-08",
+      "endDate": "2026-10",
+      "description": "Personal project: a local-first e-mail knowledge base for macOS that answers plain-language questions over the user's mailbox, with all inference on the machine (no cloud).",
+      "highlights": [
+        "Agent with 5 tools through native function calling; hybrid retrieval combining SQLite full-text search (FTS5) and vector search (sqlite-vec), fused by rank, with a similarity gate that refuses unsupported answers.",
+        "Typed facts extracted at ingest from verbatim quotes (no invented facts); evaluation on synthetic e-mail corpora graded against an answer key, with non-regression metrics.",
+        "Rust, Tauri, React, TypeScript, SQLite; local model served with MLX; MCP server; more than 1,700 automated tests; continuous integration."
       ]
     }
   ],
