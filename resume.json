@@ -7,7 +7,7 @@
     "email": "bonjour@xav.dev",
     "phone": "+33 7 59 96 51 03",
     "url": "https://xav.dev",
-    "summary": "I have 10 years of experience in web development, focused on designing complex enterprise applications. I am proficient in Angular, Vue.js and React, the most widely used front-end frameworks. Reliable applications matter to me: automated testing and continuous integration come with the job. I also enjoy building AI agents, which give users an agent to work with alongside the web interface. After 4 years in Canada and exclusively English-speaking teams, I am returning to France. I am available for a permanent position from 5 January 2027.",
+    "summary": "Drawing on 10 years of experience in web development, I design complex enterprise applications and the AI agents that fit into them. I designed and delivered the conversational agent of Bell Canada's customer-service analytics platform, then built on my own a second agent, with fully local inference, that relies on a knowledge base built from e-mails, with full-text and vector search capabilities. Senior front-end developer (Angular, Vue.js, React, TypeScript), I bring the same care to automated testing and continuous integration. I am returning to France after 4 years in Canada, working in exclusively English-speaking teams. I am available for a permanent position from 5 January 2027.",
     "location": {
       "address": "Bordeaux, France"
     },
