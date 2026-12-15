@@ -33,11 +33,11 @@
       "endDate": "2026-06",
       "summary": "Front-end development for Bell Canada's enterprise security and customer-service analytics platforms, as a senior consultant on assignment (via Talan).",
       "highlights": [
-        "Insights' conversational AI agent, a customer-service analytics platform: delivered in three weeks, first contributor, with its tests (Python).",
-        "Web firewall management console: 65% of the code as main developer; architecture and a multi-step update wizard (Vue 3, TypeScript).",
-        "Vulnerability management platform front-end: second contributor over three years; led its approval-workflow system (Vue, TypeScript).",
-        "Insights front-end, used by more than 1,100 people: 136-file Playwright end-to-end test suite, Trending Themes feature delivered end to end.",
-        "Front-ends of three other platforms, including a phishing-analysis console (22 features in nine months)."
+        "Delivered Insights' conversational AI agent in 3 weeks (Python, Google's Agent Development Kit, Gemini): it answers business users' plain-language questions about customer calls and conversations, searches with 15+ filters, opens transcripts, and generates and displays charts.",
+        "Built the new web firewall management console (WAF, Vue 3, TypeScript): designed its architecture and its 5-step update wizard with validation and cancellation on failure, to update security policies on a selection of devices.",
+        "Took over development of the vulnerability management platform (Vue 2, TypeScript): designed the exception request submission and approval system, implemented new features and maintained the existing application for more than 3 years.",
+        "Took over development of the Insights front-end, used by more than 1,100 people to analyse customer-service interactions (Vue 3, TypeScript): designed the year-over-year comparison screen for recurring themes and keywords, and reworked the granular permissions system (based on Active Directory roles).",
+        "Developed front-ends for three other platforms, including a phishing-analysis console (22 features in nine months: analysis of reported e-mails, real-time dashboard, allowed senders) and an IT asset-management platform (advanced filter system)."
       ],
       "url": "https://www.bell.ca"
     },

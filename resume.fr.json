@@ -33,11 +33,11 @@
       "endDate": "2026-06",
       "summary": "Développement front-end pour les plateformes de sécurité et d'analyse du service client de Bell Canada, en tant que consultant senior en mission (via Talan).",
       "highlights": [
-        "Agent IA conversationnel d'Insights, plateforme d'analyse du service client : livré en trois semaines, premier contributeur, avec ses tests (Python).",
-        "Interface de gestion des pare-feu web : 65 % du code en tant que développeur principal ; architecture et assistant de mise à jour en plusieurs étapes (Vue 3, TypeScript).",
-        "Interface de la plateforme de gestion des vulnérabilités : deuxième contributeur sur trois ans ; système d'approbation dirigé (Vue, TypeScript).",
-        "Interface d'Insights, utilisée par plus de 1 100 personnes : suite de tests end-to-end Playwright de 136 fichiers, fonctionnalité « Trending Themes » de bout en bout.",
-        "Interfaces de trois autres plateformes, dont une d'analyse de phishing (22 fonctionnalités en neuf mois)."
+        "Développement et livraison en 3 semaines de l'agent IA conversationnel d'Insights (Python, ADK, Gemini) : il répond en langage naturel aux questions des métiers sur les appels et les conversations clients, recherche avec 15+ filtres, accède aux transcriptions, génère et affiche des rendus graphiques.",
+        "Développement de la nouvelle interface de gestion de pare-feu web (WAF, Vue 3, TypeScript) : design de l'architecture et conception de l'assistant de mise à jour comprenant 5 étapes avec validation et annulation en cas d'échec, permettant la mise à jour des politiques de sécurité sur une sélection de dispositifs.",
+        "Reprise du développement de la plateforme de gestion des vulnérabilités (Vue 2, TypeScript) : conception du système de soumission et d'approbation des demandes d'exceptions, implémentation de nouvelles fonctionnalités et maintenance de l'existant pendant plus de 3 ans.",
+        "Reprise du développement de l'interface d'Insights, utilisée par plus de 1 100 personnes pour analyser les interactions du service client (Vue 3, TypeScript) : conception de l'écran de comparaison annuelle des thèmes et mots-clés récurrents, remaniement du système de permissions granulaires (basé sur les rôles Active Directory).",
+        "Interfaces de trois autres plateformes, dont une console d'analyse de phishing (22 fonctionnalités en neuf mois : analyse des e-mails signalés, tableau de bord en temps réel, expéditeurs autorisés) et une plateforme de gestion de parc (système de filtres avancés)."
       ],
       "url": "https://www.bell.ca"
     },
