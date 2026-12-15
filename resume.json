@@ -93,6 +93,8 @@
         "Prompt engineering",
         "MCP",
         "Python",
+        "FastAPI",
+        "Vector databases (sqlite-vec)",
         "RAG",
         "Embeddings",
         "LLM evaluation",
@@ -170,7 +172,7 @@
       "description": "Personal experiment: design of a conversational agent for macOS that answers the user's plain-language questions through a knowledge base built from a mailbox. All inference local (no cloud) with Apple MLX.",
       "highlights": [
         "From the mailbox to the local database: continuous read-only tracking of Apple Mail, incremental copy in batches, MIME parsing, plain-text bodies with quoted replies and signatures stripped.",
-        "From the database to the knowledge base: typed facts extracted by a local model from verbatim quotes (the code types the value — no invented fact); entities (people, places, etc.) and matters (subjects) rebuilt automatically from the messages and the extracted facts; full-text index of the messages (FTS5) and embeddings of segments (sqlite-vec).",
+        "From the database to the knowledge base: typed facts extracted by a local model from verbatim quotes (the code types the value — no invented fact); entities (people, places, etc.) and matters (subjects) rebuilt automatically from the messages and the extracted facts; full-text index of the messages (FTS5) and vector embeddings (sqlite-vec).",
         "From the question to the answer: router with native function calling to 5 tools, execution in SQL, full-text and vector search fused with a similarity gate, typed answer built by the code and rendered by the React front-end; evaluation on synthetic e-mail corpora and more than 1,300 automated tests.",
         "Status: the full chain works locally, from the mailbox to the answer. Still missing: attachment processing, connections to sources other than Apple Mail, cross-platform support, conversation follow-ups, better calibration and tests with other mail corpora."
       ]
@@ -188,8 +190,8 @@
   ],
   "meta": {
     "canonical": "https://github.com/nipsysdev/resume",
-    "version": "v1.9.0",
-    "lastModified": "2026-12-14",
+    "version": "v1.10.0",
+    "lastModified": "2026-12-15",
     "theme": "jsonresume-theme-stackoverflow"
   }
 }

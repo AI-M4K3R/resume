@@ -93,6 +93,8 @@
         "Prompt engineering",
         "MCP",
         "Python",
+        "FastAPI",
+        "Bases vectorielles (sqlite-vec)",
         "RAG",
         "Embeddings",
         "LLM evaluation",
@@ -170,7 +172,7 @@
       "description": "Expérimentation à titre personnel : conception d'un agent conversationnel pour macOS qui répond en langage naturel aux questions de l'utilisateur via une base de savoir construite à partir d'une boîte mail. Inférence entièrement locale (sans cloud) via Apple MLX.",
       "highlights": [
         "De la boîte mail à la base locale : suivi en continu d'Apple Mail en lecture seule, recopie incrémentale par lots, analyse MIME, corps en texte brut sans citations ni signatures.",
-        "De la base au savoir : faits typés extraits par un modèle local à partir de citations verbatim (le code type la valeur, aucun fait inventé) ; entités (individus, lieux, etc.) et dossiers (sujets) reconstitués automatiquement à partir des messages et des faits extraits ; index plein texte des messages (FTS5) et embeddings de segments (sqlite-vec).",
+        "De la base au savoir : faits typés extraits par un modèle local à partir de citations verbatim (le code type la valeur, aucun fait inventé) ; entités (individus, lieux, etc.) et dossiers (sujets) reconstitués automatiquement à partir des messages et des faits extraits ; index plein texte des messages (FTS5) et embeddings vectoriels (sqlite-vec).",
         "De la question à la réponse : routeur à appel de fonctions natif vers 5 outils, exécution en SQL, fusion plein texte et vectorielle avec seuil de similarité, réponse typée construite par le code et rendue par le front-end React ; évaluation sur des corpus d'e-mails synthétiques et plus de 1 300 tests automatisés.",
         "Statut : la chaîne complète fonctionne en local, de la boîte mail à la réponse. Il manque le traitement des pièces jointes, connexion à d'autres sources qu'Apple Mail, cross-platform, conversation, amélioration du calibrage et tests avec d'autres corpus d'e-mails."
       ]
@@ -188,8 +190,8 @@
   ],
   "meta": {
     "canonical": "https://github.com/nipsysdev/resume",
-    "version": "v1.9.0",
-    "lastModified": "2026-12-14",
+    "version": "v1.10.0",
+    "lastModified": "2026-12-15",
     "theme": "jsonresume-theme-stackoverflow",
     "language": "fr"
   }
