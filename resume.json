@@ -91,12 +91,11 @@
         "Google ADK",
         "Gemini",
         "Prompt engineering",
-        "MCP server",
+        "MCP",
         "Python",
         "RAG",
         "Embeddings",
         "LLM evaluation",
-        "Non-regression testing",
         "Local LLMs (MLX)"
       ]
     },
@@ -124,9 +123,9 @@
         "shadcn/ui",
         "Micro-frontends",
         "REST API integration",
-        "Internationalisation (i18n)",
-        "Data visualisation (Chart.js)",
-        "Desktop apps (Tauri, Rust)"
+        "i18n",
+        "Chart.js",
+        "Tauri, Rust"
       ]
     },
     {
@@ -167,11 +166,13 @@
       "name": "AnyMatter",
       "startDate": "2026-08",
       "endDate": "2026-10",
-      "description": "Personal project: a local-first e-mail knowledge base for macOS that answers plain-language questions over the user's mailbox, with all inference on the machine (no cloud).",
+      "url": "https://github.com/nipsysdev/AnyMatter",
+      "description": "Personal experiment: design of a conversational agent for macOS that answers the user's plain-language questions through a knowledge base built from a mailbox. All inference local (no cloud) with Apple MLX.",
       "highlights": [
-        "Agent with 5 tools through native function calling; hybrid retrieval combining SQLite full-text search (FTS5) and vector search (sqlite-vec), fused by rank, with a similarity gate that refuses unsupported answers.",
-        "Typed facts extracted at ingest from verbatim quotes (no invented facts); evaluation on synthetic e-mail corpora graded against an answer key, with non-regression metrics.",
-        "Rust, Tauri, React, TypeScript, SQLite; local model served with MLX; MCP server; more than 1,700 automated tests; continuous integration."
+        "From the mailbox to the local database: continuous read-only tracking of Apple Mail, incremental copy in batches, MIME parsing, plain-text bodies with quoted replies and signatures stripped.",
+        "From the database to the knowledge base: per-message profile and typed facts extracted by a local model from verbatim quotes (the code types the value — no invented fact); entities and matters rebuilt by projection; passages indexed as embeddings (sqlite-vec) and in full text (FTS5).",
+        "From the question to the screen: router with native function calling to 5 tools, execution in SQL, full-text and vector search fused with a similarity gate, typed answer built by the code and rendered by the React front-end; evaluation on synthetic e-mail corpora and more than 1,300 automated tests.",
+        "Status: the full chain works locally, from the mailbox to the answer. Still missing: attachment processing, connections to sources other than Apple Mail, cross-platform support, conversation follow-ups, better calibration and tests with other mail corpora."
       ]
     }
   ],

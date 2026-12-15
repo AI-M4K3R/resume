@@ -87,17 +87,16 @@
       "name": "IA",
       "keywords": [
         "Agents IA",
-        "Appel d'outils",
+        "Tool calling",
         "Google ADK",
         "Gemini",
         "Prompt engineering",
-        "Serveur MCP",
+        "MCP",
         "Python",
         "RAG",
         "Embeddings",
-        "Évaluation de LLM",
-        "Tests de non-régression",
-        "LLM locaux (MLX)"
+        "LLM evaluation",
+        "Local LLMs (MLX)"
       ]
     },
     {
@@ -124,9 +123,9 @@
         "shadcn/ui",
         "Micro-frontends",
         "Intégration d'API REST",
-        "Internationalisation (i18n)",
-        "Visualisation de données (Chart.js)",
-        "Applications desktop (Tauri, Rust)"
+        "i18n",
+        "Chart.js",
+        "Tauri, Rust"
       ]
     },
     {
@@ -167,11 +166,13 @@
       "name": "AnyMatter",
       "startDate": "2026-08",
       "endDate": "2026-10",
-      "description": "Projet personnel : assistant de messagerie à connaissance locale pour macOS, qui répond en langage naturel aux questions sur la boîte mail de l'utilisateur, avec une inférence entièrement locale (sans cloud).",
+      "url": "https://github.com/nipsysdev/AnyMatter",
+      "description": "Expérimentation à titre personnelle : conception d'un agent conversationnel pour macOS qui répond en langage naturel aux questions de l'utilisateur via une base de savoir construite à partir d'une boîte mail. Inférence entièrement locale (sans cloud) via Apple MLX.",
       "highlights": [
-        "Agent à 5 outils en appel de fonctions natif ; recherche hybride associant recherche plein texte (SQLite FTS5) et recherche vectorielle (sqlite-vec), fusionnée par rangs, avec un seuil de similarité qui refuse les réponses sans appui.",
-        "Faits typés extraits à l'ingestion à partir de citations verbatim (aucun fait inventé) ; évaluation sur des corpus d'e-mails synthétiques notés contre une clé de réponses, avec métriques de non-régression.",
-        "Rust, Tauri, React, TypeScript, SQLite ; modèle local servi avec MLX ; serveur MCP ; plus de 1 700 tests automatisés ; intégration continue."
+        "De la boîte mail à la base locale : suivi en continu d'Apple Mail en lecture seule, recopie incrémentale par lots, analyse MIME, corps en texte brut sans citations ni signatures.",
+        "De la base au savoir : fiche et faits typés extraits par un modèle local à partir de citations verbatim (le code type la valeur, aucun fait inventé) ; entités et dossiers reconstruits par projection ; passages indexés en embeddings (sqlite-vec) et en plein texte (FTS5).",
+        "De la question à l'écran : routeur à appel de fonctions natif vers 5 outils, exécution en SQL, fusion plein texte et vectoriel avec seuil de similarité, réponse typée construite par le code et rendue par le front-end React ; évaluation sur des corpus d'e-mails synthétiques et plus de 1 300 tests automatisés.",
+        "Statut : la chaîne complète fonctionne en local, de la boîte mail à la réponse. Il manque le traitement des pièces jointes, connexion à d'autres sources que Apple Mail, cross-platform, conversation, amélioration du calibrage et tests avec d'autres corpus de mails."
       ]
     }
   ],
