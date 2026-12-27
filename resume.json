@@ -2,12 +2,12 @@
   "$schema": "https://raw.githubusercontent.com/jsonresume/resume-schema/v1.2.1/schema.json",
   "basics": {
     "name": "Xavier Saliniere",
-    "label": "Senior Front-End Developer — Applied AI (Agents, RAG)",
+    "label": "Senior Full-Stack Developer — AI Applications (Agents, RAG)",
     "image": "photo.png",
     "email": "bonjour@xav.dev",
     "phone": "+33 7 59 96 51 03",
     "url": "https://xav.dev",
-    "summary": "Drawing on 10 years of experience in web development, I design complex enterprise applications and the AI agents that fit into them. I designed and delivered the conversational agent of Bell Canada's customer-service analytics platform, then built on my own a second agent, with fully local inference, that relies on a knowledge base built from e-mails, with full-text and vector search capabilities. Senior front-end developer (Angular, Vue.js, React, TypeScript), I bring the same care to automated testing and continuous integration. I am returning to France after 4 years in Canada, working in exclusively English-speaking teams. I am available for a permanent position from 5 January 2027.",
+    "summary": "Full-stack developer for AI applications: from the Spring Boot API to the agent's retrieval and evaluation loop. Ten years of web development, the last year full-stack (Java/Spring Boot, Vue/TypeScript, FastAPI/Python). A conversational agent delivered to production at Bell Canada, on its customer-service analytics platform (1,100+ users); as a personal project, AnyMatter, an open-source local-first mail agent with hybrid retrieval (SQLite full-text and vector) and an offline evaluation suite. Automated testing and continuous integration come with the job. Returning to France after 4 years in Canada working with English-speaking teams. Available for a permanent position from 5 January 2027.",
     "location": {
       "address": "Bordeaux, France"
     },
@@ -31,13 +31,14 @@
       "position": "Senior Full-Stack Developer",
       "startDate": "2022-01",
       "endDate": "2026-06",
-      "summary": "Front-end development for Bell Canada's security and customer-service analytics platforms, as a senior consultant on assignment (via Talan).",
+      "summary": "Full-stack development on the Insights analytics platform (Vue 3, Java/Spring Boot, Python agent); front-end development on its security platforms.",
       "highlights": [
         "Delivered Insights' conversational AI agent in 3 weeks (Python, Google's Agent Development Kit, Gemini): it answers business users' plain-language questions about customer calls and conversations, searches with 15+ filters, opens transcripts, and generates and displays charts.",
         "Built the new web firewall management console (WAF, Vue 3, TypeScript): designed its architecture and its 5-step update wizard with validation and cancellation on failure, to update security policies on a selection of devices.",
         "Took over development of the vulnerability management platform (Vue 2, TypeScript): designed the exception request submission and approval system, implemented new features and maintained the existing application for more than 3 years.",
         "Took over development of the Insights front-end, used by more than 1,100 people to analyse customer-service interactions (Vue 3, TypeScript): designed the year-over-year comparison screen for recurring themes and keywords, and reworked the granular permissions system (based on Active Directory roles).",
-        "Developed front-ends for three other platforms, including a phishing-analysis console (22 features in nine months: analysis of reported e-mails, real-time dashboard, allowed senders) and an IT asset-management platform (advanced filter system)."
+        "Back-end development on the Insights BFF (Java 17, Spring Boot 2.7, MongoDB, the Data team's Elasticsearch): server-side permission validation with its unit tests and a production permission hotfix, new search fields, interaction types and chat hierarchy levels in the Elasticsearch query builder, a MongoDB query cache with per-query TTLs and feature flags, and cache-administration endpoints.",
+        "Developed front-ends for three other platforms, including a phishing-analysis console (22 features in nine months) and an IT asset-management platform (advanced filter system)."
       ],
       "url": "https://www.bell.ca"
     },
@@ -92,13 +93,25 @@
         "Gemini",
         "Prompt engineering",
         "MCP",
-        "Python",
-        "FastAPI",
         "Vector databases (sqlite-vec)",
         "RAG",
         "Embeddings",
         "LLM evaluation",
         "Local LLMs (MLX)"
+      ]
+    },
+    {
+      "name": "Back-end & data",
+      "keywords": [
+        "Java",
+        "Spring Boot",
+        "Python",
+        "FastAPI",
+        "Rust",
+        "SQLite (FTS5, sqlite-vec)",
+        "Elasticsearch",
+        "MongoDB",
+        "REST API design"
       ]
     },
     {
@@ -110,11 +123,9 @@
         "TypeScript",
         "JavaScript",
         "Next.js",
-        "Node.js",
         "Pinia",
         "Redux",
-        "Vite",
-        "shadcn/ui"
+        "Vite"
       ]
     },
     {
@@ -123,11 +134,12 @@
         "Design systems",
         "Storybook",
         "Tailwind CSS",
+        "shadcn/ui",
         "Micro-frontends",
         "REST API integration",
         "i18n",
         "Chart.js",
-        "Tauri, Rust"
+        "Tauri"
       ]
     },
     {
@@ -190,8 +202,8 @@
   ],
   "meta": {
     "canonical": "https://github.com/nipsysdev/resume",
-    "version": "v1.10.0",
-    "lastModified": "2026-12-15",
+    "version": "v1.11.0",
+    "lastModified": "2026-12-27",
     "theme": "jsonresume-theme-stackoverflow"
   }
 }
