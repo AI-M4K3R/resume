@@ -2,12 +2,12 @@
   "$schema": "https://raw.githubusercontent.com/jsonresume/resume-schema/v1.2.1/schema.json",
   "basics": {
     "name": "Xavier Saliniere",
-    "label": "Développeur front-end senior — IA appliquée (agents, RAG)",
+    "label": "Développeur full-stack senior — IA appliquée (agents, RAG)",
     "image": "photo.png",
     "email": "bonjour@xav.dev",
     "phone": "+33 7 59 96 51 03",
     "url": "https://xav.dev",
-    "summary": "Fort de 10 ans d'expérience en développement Web, je conçois des applications d'entreprise complexes et les agents IA qui s'y intègrent. J'ai conçu et livré l'agent conversationnel de la plateforme d'analyse du service client de Bell Canada, puis développé à titre personnel un second agent, à inférence entièrement locale, qui s'appuie sur une base de savoir construite à partir d'e-mails avec des capacités de recherche plein texte et vectorielle. Développeur front-end senior (Angular, Vue.js, React, TypeScript), je porte le même soin aux tests automatisés et à l'intégration continue. Je reviens en France après avoir vécu 4 ans au Canada et travaillé au sein d'équipes exclusivement anglophones. Je suis disponible pour un CDI à partir du 5 janvier 2027.",
+    "summary": "Développeur full-stack d'applications IA : de l'API Spring Boot à la recherche (RAG) et à l'évaluation des agents. Fort de 10 ans d'expérience en développement Web, la dernière année en full-stack (Java/Spring Boot, Vue/TypeScript, FastAPI/Python). Un agent conversationnel livré en production chez Bell Canada, et à titre personnel, AnyMatter, agent \"RAG sur-email\" open source et local-first. Retour en France après 4 ans au Canada à travailler avec des équipes anglophones. Disponible pour un CDI à partir du 5 janvier 2027.",
     "location": {
       "address": "Bordeaux, France"
     },
@@ -31,13 +31,14 @@
       "position": "Développeur Full-Stack Senior",
       "startDate": "2022-01",
       "endDate": "2026-06",
-      "summary": "Développement front-end pour les plateformes de sécurité et d'analyse du service client de Bell Canada, en tant que consultant senior en mission (via Talan).",
+      "summary": "Rôle full-stack sur la plateforme d'analyse Insights + rôle front-end sur les plateformes de sécurité.",
       "highlights": [
         "Développement et livraison en 3 semaines de l'agent IA conversationnel d'Insights (Python, Google ADK, Gemini) : il répond en langage naturel aux questions des métiers sur les appels et les conversations clients, recherche avec 15+ filtres, accède aux transcriptions, génère et affiche des rendus graphiques.",
+        "Reprise du développement de l'interface d'Insights, utilisée par plus de 1 100 personnes pour analyser les interactions du service client (Vue 3, TypeScript) : conception de l'écran de comparaison annuelle des thèmes et mots-clés récurrents, remaniement du système de permissions granulaires (basé sur rôles Active Directory).",
+        "Développement back-end sur le BFF d'Insights (Java 17, Spring Boot 2.7, MongoDB, connecté au cluster Elasticsearch de l'équipe Data) : validation des permissions, extension du générateur de requêtes Elasticsearch, cache de requêtes MongoDB et endpoint d'administration du cache.",
         "Développement de la nouvelle interface de gestion de pare-feu web (WAF, Vue 3, TypeScript) : design de l'architecture et conception de l'assistant de mise à jour comprenant 5 étapes avec validation et annulation en cas d'échec, permettant la mise à jour des politiques de sécurité sur une sélection de dispositifs.",
         "Reprise du développement de la plateforme de gestion des vulnérabilités (Vue 2, TypeScript) : conception du système de soumission et d'approbation des demandes d'exception, implémentation de nouvelles fonctionnalités et maintenance de l'existant pendant plus de 3 ans.",
-        "Reprise du développement de l'interface d'Insights, utilisée par plus de 1 100 personnes pour analyser les interactions du service client (Vue 3, TypeScript) : conception de l'écran de comparaison annuelle des thèmes et mots-clés récurrents, remaniement du système de permissions granulaires (basé sur les rôles Active Directory).",
-        "Interfaces de trois autres plateformes, dont une console d'analyse de phishing (22 fonctionnalités en neuf mois : analyse des e-mails signalés, tableau de bord en temps réel, expéditeurs autorisés) et une plateforme de gestion de parc (système de filtres avancés)."
+        "Interfaces de trois autres plateformes, dont une console d'analyse de phishing (22 fonctionnalités en neuf mois) et une plateforme de gestion de parc (système de filtres avancés)."
       ],
       "url": "https://www.bell.ca"
     },
@@ -87,18 +88,30 @@
       "name": "Intelligence Artificielle",
       "keywords": [
         "Agents IA",
-        "Tool calling",
+        "Appel d'outils",
         "Google ADK",
         "Gemini",
         "Prompt engineering",
-        "MCP",
-        "Python",
-        "FastAPI",
-        "Bases vectorielles (sqlite-vec)",
+        "Serveur MCP",
+        "Bases vectorielles",
         "RAG",
         "Embeddings",
-        "LLM evaluation",
-        "Local LLMs (MLX)"
+        "Évaluation LLM",
+        "LLM locaux"
+      ]
+    },
+    {
+      "name": "Développement back-end et données",
+      "keywords": [
+        "Java",
+        "Spring Boot",
+        "Python",
+        "FastAPI",
+        "Rust",
+        "SQLite",
+        "Elasticsearch",
+        "MongoDB",
+        "Conception d'API REST"
       ]
     },
     {
@@ -110,7 +123,6 @@
         "TypeScript",
         "JavaScript",
         "Next.js",
-        "Node.js",
         "Pinia",
         "Redux",
         "Vite",
@@ -120,25 +132,14 @@
     {
       "name": "UI et architecture",
       "keywords": [
-        "Design systems",
         "Storybook",
         "Tailwind CSS",
+        "shadcn/ui",
         "Micro-frontends",
         "Intégration d'API REST",
         "i18n",
         "Chart.js",
-        "Tauri, Rust"
-      ]
-    },
-    {
-      "name": "Qualité et pratiques",
-      "keywords": [
-        "Performance web",
-        "Revue de code",
-        "Accessibilité (RGAA, WCAG)",
-        "Documentation technique",
-        "Agile (Scrum, Kanban)",
-        "Mentorat"
+        "Tauri"
       ]
     },
     {
@@ -190,8 +191,8 @@
   ],
   "meta": {
     "canonical": "https://github.com/nipsysdev/resume",
-    "version": "v1.10.0",
-    "lastModified": "2026-12-15",
+    "version": "v1.11.0",
+    "lastModified": "2026-12-27",
     "theme": "jsonresume-theme-stackoverflow",
     "language": "fr"
   }
