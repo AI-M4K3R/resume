@@ -31,13 +31,13 @@
       "position": "Senior Full-Stack Developer",
       "startDate": "2022-01",
       "endDate": "2026-06",
-      "summary": "Full-stack development on the Insights analytics platform (Vue 3, Java/Spring Boot, Python agent); front-end development on its security platforms.",
+      "summary": "Full-stack role on the Insights analytics platform + front-end role on its security platforms.",
       "highlights": [
         "Delivered Insights' conversational AI agent in 3 weeks (Python, Google's Agent Development Kit, Gemini): it answers business users' plain-language questions about customer calls and conversations, searches with 15+ filters, opens transcripts, and generates and displays charts.",
+        "Took over development of the Insights front-end, used by more than 1,100 people to analyse customer-service interactions (Vue 3, TypeScript): designed the year-over-year comparison screen for recurring themes and keywords, and reworked the granular permissions system (based on Active Directory roles).",
+        "Back-end development on the Insights BFF (Java 17, Spring Boot 2.7, MongoDB, connected to the Data team's Elasticsearch cluster): permission validation, Elasticsearch query-builder extensions, MongoDB query cache and the cache-administration endpoint.",
         "Built the new web firewall management console (WAF, Vue 3, TypeScript): designed its architecture and its 5-step update wizard with validation and cancellation on failure, to update security policies on a selection of devices.",
         "Took over development of the vulnerability management platform (Vue 2, TypeScript): designed the exception request submission and approval system, implemented new features and maintained the existing application for more than 3 years.",
-        "Took over development of the Insights front-end, used by more than 1,100 people to analyse customer-service interactions (Vue 3, TypeScript): designed the year-over-year comparison screen for recurring themes and keywords, and reworked the granular permissions system (based on Active Directory roles).",
-        "Back-end development on the Insights BFF (Java 17, Spring Boot 2.7, MongoDB, the Data team's Elasticsearch): server-side permission validation with its unit tests and a production permission hotfix, new search fields, interaction types and chat hierarchy levels in the Elasticsearch query builder, a MongoDB query cache with per-query TTLs and feature flags, and cache-administration endpoints.",
         "Developed front-ends for three other platforms, including a phishing-analysis console (22 features in nine months) and an IT asset-management platform (advanced filter system)."
       ],
       "url": "https://www.bell.ca"
@@ -93,11 +93,11 @@
         "Gemini",
         "Prompt engineering",
         "MCP",
-        "Vector databases (sqlite-vec)",
+        "Vector databases",
         "RAG",
         "Embeddings",
         "LLM evaluation",
-        "Local LLMs (MLX)"
+        "Local LLMs"
       ]
     },
     {
@@ -108,7 +108,7 @@
         "Python",
         "FastAPI",
         "Rust",
-        "SQLite (FTS5, sqlite-vec)",
+        "SQLite",
         "Elasticsearch",
         "MongoDB",
         "REST API design"
@@ -131,7 +131,6 @@
     {
       "name": "UI and architecture",
       "keywords": [
-        "Design systems",
         "Storybook",
         "Tailwind CSS",
         "shadcn/ui",
@@ -140,17 +139,6 @@
         "i18n",
         "Chart.js",
         "Tauri"
-      ]
-    },
-    {
-      "name": "Quality and practices",
-      "keywords": [
-        "Web performance",
-        "Code review",
-        "Accessibility (RGAA, WCAG)",
-        "Technical documentation",
-        "Agile (Scrum, Kanban)",
-        "Mentoring"
       ]
     },
     {
