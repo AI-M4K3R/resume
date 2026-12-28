@@ -96,7 +96,7 @@
         "Bases vectorielles",
         "RAG",
         "Embeddings",
-        "Eval",
+        "Évaluation LLM",
         "LLM locaux"
       ]
     },
