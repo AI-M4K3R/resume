@@ -7,7 +7,7 @@
     "email": "bonjour@xav.dev",
     "phone": "+33 7 59 96 51 03",
     "url": "https://xav.dev",
-    "summary": "Full-stack developer for AI applications: from the Spring Boot API to the agent's retrieval and evaluation loop. Ten years of web development, the last year full-stack (Java/Spring Boot, Vue/TypeScript, FastAPI/Python). A conversational agent delivered to production at Bell Canada, on its customer-service analytics platform (1,100+ users); as a personal project, AnyMatter, an open-source local-first mail agent with hybrid retrieval (SQLite full-text and vector) and an offline evaluation suite. Automated testing and continuous integration come with the job. Returning to France after 4 years in Canada working with English-speaking teams. Available for a permanent position from 5 January 2027.",
+    "summary": "Full-stack developer of AI applications: from the Spring Boot API to the retrieval (RAG) and evaluation of agents. With 10 years of experience in web development, the last year full-stack (Java/Spring Boot, Vue/TypeScript, FastAPI/Python). A conversational agent delivered to production at Bell Canada, and, as a personal project, AnyMatter, an open-source, local-first \"e-mail RAG\" agent. Returning to France after 4 years in Canada working with English-speaking teams. Available for a permanent position from 5 January 2027.",
     "location": {
       "address": "Bordeaux, France"
     },
@@ -125,7 +125,8 @@
         "Next.js",
         "Pinia",
         "Redux",
-        "Vite"
+        "Vite",
+        "shadcn/ui"
       ]
     },
     {
