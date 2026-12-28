@@ -7,7 +7,7 @@
     "email": "bonjour@xav.dev",
     "phone": "+33 7 59 96 51 03",
     "url": "https://xav.dev",
-    "summary": "Développeur full-stack pour des applications IA : de l'API Spring Boot à la recherche (RAG) et à l'évaluation des agents. 10 ans de développement Web, la dernière année en full-stack (Java/Spring Boot, Vue/TypeScript, FastAPI/Python). Un agent conversationnel livré en production chez Bell Canada, sur la plateforme d'analyse du service client (plus de 1 100 utilisateurs) ; à titre personnel, AnyMatter, agent de messagerie open source et local-first, avec recherche hybride (SQLite plein texte et vectoriel) et une suite d'évaluation hors ligne. Tests automatisés et intégration continue font partie du métier. Retour en France après 4 ans au Canada à travailler avec des équipes anglophones. Disponible pour un CDI à partir du 5 janvier 2027.",
+    "summary": "Développeur full-stack d'applications IA : de l'API Spring Boot à la recherche (RAG) et à l'évaluation des agents. Fort de 10 ans d'expérience en développement Web, la dernière année en full-stack (Java/Spring Boot, Vue/TypeScript, FastAPI/Python). Un agent conversationnel livré en production chez Bell Canada, et à titre personnel, AnyMatter, agent \"RAG sur-email\" open source et local-first. Retour en France après 4 ans au Canada à travailler avec des équipes anglophones. Disponible pour un CDI à partir du 5 janvier 2027.",
     "location": {
       "address": "Bordeaux, France"
     },
@@ -31,13 +31,13 @@
       "position": "Développeur Full-Stack Senior",
       "startDate": "2022-01",
       "endDate": "2026-06",
-      "summary": "Développement full-stack sur la plateforme d'analyse Insights (Vue 3, Java/Spring Boot, agent Python) ; développement front-end sur ses plateformes de sécurité.",
+      "summary": "Rôle full-stack sur la plateforme d'analyse Insights + rôle front-end sur les plateformes de sécurité.",
       "highlights": [
         "Développement et livraison en 3 semaines de l'agent IA conversationnel d'Insights (Python, Google ADK, Gemini) : il répond en langage naturel aux questions des métiers sur les appels et les conversations clients, recherche avec 15+ filtres, accède aux transcriptions, génère et affiche des rendus graphiques.",
+        "Reprise du développement de l'interface d'Insights, utilisée par plus de 1 100 personnes pour analyser les interactions du service client (Vue 3, TypeScript) : conception de l'écran de comparaison annuelle des thèmes et mots-clés récurrents, remaniement du système de permissions granulaires (basé sur rôles Active Directory).",
+        "Développement back-end sur le BFF d'Insights (Java 17, Spring Boot 2.7, MongoDB, connecté au cluster Elasticsearch de l'équipe Data) : validation des permissions, extension du générateur de requêtes Elasticsearch, cache de requêtes MongoDB et endpoint d'administration du cache.",
         "Développement de la nouvelle interface de gestion de pare-feu web (WAF, Vue 3, TypeScript) : design de l'architecture et conception de l'assistant de mise à jour comprenant 5 étapes avec validation et annulation en cas d'échec, permettant la mise à jour des politiques de sécurité sur une sélection de dispositifs.",
         "Reprise du développement de la plateforme de gestion des vulnérabilités (Vue 2, TypeScript) : conception du système de soumission et d'approbation des demandes d'exception, implémentation de nouvelles fonctionnalités et maintenance de l'existant pendant plus de 3 ans.",
-        "Reprise du développement de l'interface d'Insights, utilisée par plus de 1 100 personnes pour analyser les interactions du service client (Vue 3, TypeScript) : conception de l'écran de comparaison annuelle des thèmes et mots-clés récurrents, remaniement du système de permissions granulaires (basé sur les rôles Active Directory).",
-        "Développement back-end sur le BFF d'Insights (Java 17, Spring Boot 2.7, MongoDB, cluster Elasticsearch de l'équipe Data) : validation des permissions côté serveur et ses tests unitaires, correctif de permission livré en production, extensions du générateur de requêtes Elasticsearch (nouveaux champs, types d'interactions, niveaux de hiérarchie chat), cache de requêtes MongoDB (TTL par type de requête, feature flags) et points d'administration du cache.",
         "Interfaces de trois autres plateformes, dont une console d'analyse de phishing (22 fonctionnalités en neuf mois) et une plateforme de gestion de parc (système de filtres avancés)."
       ],
       "url": "https://www.bell.ca"
@@ -93,11 +93,11 @@
         "Gemini",
         "Prompt engineering",
         "Serveur MCP",
-        "Bases vectorielles (sqlite-vec)",
+        "Bases vectorielles",
         "RAG",
         "Embeddings",
-        "Évaluation de LLM",
-        "LLM locaux (MLX)"
+        "Eval",
+        "LLM locaux"
       ]
     },
     {
@@ -108,7 +108,7 @@
         "Python",
         "FastAPI",
         "Rust",
-        "SQLite (FTS5, sqlite-vec)",
+        "SQLite",
         "Elasticsearch",
         "MongoDB",
         "Conception d'API REST"
@@ -132,7 +132,6 @@
     {
       "name": "UI et architecture",
       "keywords": [
-        "Design systems",
         "Storybook",
         "Tailwind CSS",
         "shadcn/ui",
@@ -141,17 +140,6 @@
         "i18n",
         "Chart.js",
         "Tauri"
-      ]
-    },
-    {
-      "name": "Qualité et pratiques",
-      "keywords": [
-        "Performance web",
-        "Revue de code",
-        "Accessibilité (RGAA, WCAG)",
-        "Documentation technique",
-        "Agile (Scrum, Kanban)",
-        "Mentorat"
       ]
     },
     {
